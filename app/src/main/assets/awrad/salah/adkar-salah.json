@@ -1,0 +1,582 @@
+{
+  "file": "awrad/salah/adkar-salah.json",
+  "headerTitle": "أذكار-الصلاة",
+  "items": [
+    {
+      "type": "section_title",
+      "text": "أدعية استفتاح الصلاة",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_0"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم باعد بيني وبين خطاياي كما باعدت بين المشرق والمغرب، اللهم نقني من خطاياي كما ينقى الثوب الأبيض من الدنس، اللهم اغسلني من خطاياي، بالثلج والماء والبرد.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_1"
+    },
+    {
+      "type": "prayer",
+      "text": "سبحانك اللهم وبحمدك، وتبارك اسمك، وتعالى جدك، ولا إله غيرك.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_2"
+    },
+    {
+      "type": "prayer",
+      "text": "الحمد لله حمدا كثيرا طيبا مباركا فيه.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_3"
+    },
+    {
+      "type": "prayer",
+      "text": "الله أكبر كبيرا، والحمد لله كثيرا، وسبحان الله بكرة واصيلا. أعوذ بالله من الشيطان: من نفخه، ونفثه، وهمزه.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_4"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم رب جبرائيل، وميكائيل، وإسرافيل، فاطر السموات والأرض، عالم الغيب والشهادة أنت تحكم بين عبادك فيما كانوا فيه يختلفون، اهدني لما اختلف فيه من الحق بإذنك إنك تهدي من تشاء إلى صراط مستقيم.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_5"
+    },
+    {
+      "type": "prayer",
+      "text": "وجهت وجهي للذي فطر السموات والأرض حنيفا وما أنا من المشركين، إن صلاتي، ونسكي، ومحياي، ومماتي لله رب العالمين، لا شريك له وبذلك أمرت وانا من المسلمين، اللهم أنت الملك لا إله إلا أنت، أنت ربي وأنا عبدك، ظلمت نفسي واعترفت بذنبي فاغفر لي ذنوبي جميعا إنه لا يغفر الذنوب إلا أنت. واهدني لأحسن الأخلاق لا يهدي لأحسنها إلا أنت، واصرف عني سيئها، لا يصرف عني سيئها إلا أنت، لبيك وسعديك، والخير كله بيديك، والشر ليس إليك، أنا بك وإليك، تباركت وتعاليت، أستغفرك وأتوب إليك.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_6"
+    },
+    {
+      "type": "section_title",
+      "text": "أدعية الركوع",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_7"
+    },
+    {
+      "type": "dhikr",
+      "text": "سبحان ربي العظيم.",
+      "repeatLabel": "(ثلاث مرات أو أكثر)",
+      "targetCount": 3,
+      "note": null,
+      "id": "adkar-salah.html_8"
+    },
+    {
+      "type": "dhikr",
+      "text": "سبحان ربي العظيم وبحمده.",
+      "repeatLabel": "(ثلاث مرات)",
+      "targetCount": 3,
+      "note": null,
+      "id": "adkar-salah.html_9"
+    },
+    {
+      "type": "prayer",
+      "text": "سبحانك اللهم ربنا وبحمدك، اللهم اغفر لي.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_10"
+    },
+    {
+      "type": "prayer",
+      "text": "سبوح، قدوس، رب الملائكة والروح.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_11"
+    },
+    {
+      "type": "prayer",
+      "text": "سبحان ذي الجبروت، والملكوت، والكبرياء، والعظمة.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_12"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم لك ركعت، وبك آمنت، ولك أسلمت، خشع لك سمعي وبصري، ومخي وعظمي وعصبي.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_13"
+    },
+    {
+      "type": "section_title",
+      "text": "أدعية الرفع من الركوع",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_14"
+    },
+    {
+      "type": "prayer",
+      "text": "سمع الله لمن حمده.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_15"
+    },
+    {
+      "type": "prayer",
+      "text": "ربنا ولك الحمد، حمدا كثيرا طيبا مباركا فيه.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_16"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم لك ركعت، وبك آمنت، ولك اسلمت، خشع لك سمعي، و بصـري، ومخي، وعظمي، وعصبي، وما استقلت به قدمي لله رب العالمين.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_17"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم ربنا لك الحمد ملء السماوات وملء الارض، وما بينهما، وملء ما شئت من شيء بعد، أهل الثناء والمجد، أحق ما قال العبد، وكلنا لك عبد، اللهم لا مانع لما أعطيت، ولا معطي لما منعت، ولا ينفع ذا الجد منك الجد.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_18"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم لك الحمد ملء السماء، وملء الارض، وملء ما شئت من شيء بعد، اللهم طهرني بالثلج والبرد، والماء البارد، اللهم طهرني من الذنوب والخطايا، كما ينقى الثوب الابيض من الوسخ.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_19"
+    },
+    {
+      "type": "section_title",
+      "text": "أدعية السجود",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_20"
+    },
+    {
+      "type": "dhikr",
+      "text": "سبحان ربي الأعلى.",
+      "repeatLabel": "(ثلاث مرات أو أكثر)",
+      "targetCount": 3,
+      "note": null,
+      "id": "adkar-salah.html_21"
+    },
+    {
+      "type": "dhikr",
+      "text": "سبحان ربي الأعلى وبحمده.",
+      "repeatLabel": "(ثلاث مرات)",
+      "targetCount": 3,
+      "note": null,
+      "id": "adkar-salah.html_22"
+    },
+    {
+      "type": "prayer",
+      "text": "سبوح قدوس رب الملائكة والروح.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_23"
+    },
+    {
+      "type": "prayer",
+      "text": "سبحانكاللهم ربنا وبحمدك، اللهم اغفر لي.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_24"
+    },
+    {
+      "type": "prayer",
+      "text": "سبحان ذي الجبروت والملكوت والكبرياء والعظمة.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_25"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم اغفر لي ذنبي كله دقه وجله، وأوله وأكمله، ولانيت وسره.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_26"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم لك سجدت وبك آمنت، ولك أسلمت، سجد وجهي للذي خلقه، وصوره، وشق سمعه وبصره، تبارك الله أحسن الخالقين.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_27"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم إني أعوذ برضاك من سخطك، وبمعافاتك من عقوبتك، وأعوذ بك منك، لا أحصـي ثناء عليك، أنت كما أثنيت على نفسك.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_28"
+    },
+    {
+      "type": "prayer",
+      "text": "رب اعط نفسي تقواها زكها أنت خير من زكاها أنت وليها ومولاها.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_29"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم اجعل في قلبي نورا واجعل في سمعي نورا واجعل في بصري نورا واجعل من تحتي نورا واجعل من فوقي نورا وعن يميني نورا وعن يساري نورا واجعل أمامي نورا واجعل خلفي نورا وأعظم لي نورا.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_30"
+    },
+    {
+      "type": "prayer",
+      "text": "ملحوظة: بعد أن يختار أحد أدعية السجود ، يسن له أن يدعوا بما شاء ،لأن \"أقرب ما يكون العبد من ربه وهو ساجد، فأكثروا الدعاء\".",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_31"
+    },
+    {
+      "type": "section_title",
+      "text": "أدعية الجلوس بين السجدتين",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_32"
+    },
+    {
+      "type": "prayer",
+      "text": "رب اغفر لي، رب اغفر لي.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_33"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم اغفر لي، وارحمني، واهدني، واجبرني، وعافني، وارزقني، وارفعني.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_34"
+    },
+    {
+      "type": "prayer",
+      "text": "ملحوظة: كان النبي صلى الله عليه وسلم يطيل هذا الركن بقدر السجود.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_35"
+    },
+    {
+      "type": "section_title",
+      "text": "دعاء سجود التلاوة",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_36"
+    },
+    {
+      "type": "prayer",
+      "text": "سجد وجهي للذي خلقه، وشق سمعه وبصره، بحوله وقوته، فتبارك الله أحسن الـخالقين.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_37"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم اكتب لي بها عندك أجرا، وضع عني بها وزرا، واجعلها لي عندك ذخرا، وتقبلها مني كما تقبلتها من عبدك داود.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_38"
+    },
+    {
+      "type": "section_title",
+      "text": "التشهد الأول",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_39"
+    },
+    {
+      "type": "prayer",
+      "text": "التحيات لله والصلوات والطيبات السلام عليك أيها النبي ورحمة الله وبركاته السلام علينا وعلى عباد الله الصالحين ، أشهد أن لا إله إلا الله وأشهد أن سيدنا محمدا عبده ورسوله.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_40"
+    },
+    {
+      "type": "section_title",
+      "text": "التشهد الأخير",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_41"
+    },
+    {
+      "type": "prayer",
+      "text": "التحيات لله والصلوات والطيبات السلام عليك أيها النبي ورحمة الله وبركاته السلام علينا وعلى عباد الله الصالحين ، أشهد أن لا إله إلا الله وأشهد أن سيدنا محمدا عبده ورسوله. اللهم صل على سيدنا محمد وعلى آل سيدنا محمد كما صليت على إبراهيم وعلى آل إبراهيم إنك حميد مجيد ، اللهم بارك على سيدنا محمد وعلى آل سيدنا محمد كما باركت على إبراهيم وعلى آل إبراهيم إنك حميد مجيد.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_42"
+    },
+    {
+      "type": "section_title",
+      "text": "أدعية بعد التشهد الأخير وقبل السلام",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_43"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم إني أعوذ بك من عذاب القبر، ومن عذاب جهنم، ومن فتنة المحيا والممات، ومن شر فتنة المسيح الدجال.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_44"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم إني أعوذ بك من عذاب القبر. وأعوذ بك من فتنة المسيح الدجال. وأعوذ بك من فتنة المحيا والممات. اللهم إني أعوذ بك من المأثم والمغرم .",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_45"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم إني ظلمت نفسي ظلما كثيرا ، ولا يغفر الذنوب إلا أنت. فاغفر لي مغفرة من عندك وارحمني، إنك أنت الغفور الرحيم.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_46"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم اغفر لي ما قدمت وما أخرت. وما أسررت وما أعلنت. وما أسرفت. وما أنت أعلم به مني. أنت المقدم وأنت المؤخر. لا إله إلا أنت.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_47"
+    },
+    {
+      "type": "prayer",
+      "text": "ربنا آتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_48"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم إني أسألك الجنة وأعوذ بك من النار.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_49"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم إني أسألك يا ألله بأنك الواحد الأحد الصمد الذي لم يلد ولم يولد، ولم يكن له كفوا أحد، أن تغفر لي ذنوبي إنك أنت الغفور الرحيم.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_50"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم حاسبني حسابا يسيرا.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_51"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم إني أسألك بأن لك الحمد لا إله إلا أنت وحدك لا شريك لك، المنان، يا بديع السموات والارض يا ذا الجلال والإكرام، يا حي يا قيوم إني أسألك الجنة وأعوذ بك من النار.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_52"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم إني أسألك بأني أشهد أنك أنت الله لا إله إلا أنت الأحد الصمد الذي لم يلد ولم يولد ولم يكن له كفوا أحد.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_53"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم بعلمك الغيب وقدرتك على الخلق أحيني ما علمت الحياة خيرا لي، وتوفني إذا علمت الوفاة خيرا لي، اللهم إني أسألك خشيتك في الغيب والشهادة، وأسألك كلمة الحق في الرضا والغضب، وأسألك القصد في الغنى والفقر، وأسألك نعيما لا ينفد، وأسألك قرة عين لا تنقطع، وأسألك الرضا بعد القضاء، وأسألك برد العيش بعد الموت، وأسألك لذة النظر إلى وجهك، والشوق إلى لقائك في غير ضراء مضرة، ولا فتنة مضلة، اللهم زينا بزينة الإيمان، واجعلنا هداة مهتدين.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_54"
+    },
+    {
+      "type": "section_title",
+      "text": "دعاء القنوت",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_55"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم اهدني فيمن هديت، وعافني فيمن عافيت، وتولني فيمن توليت، وبارك لي فيما أعطيت، وقني شر ما قضيت، فإنك تقضي ولا يقضى عليك، إنه لا يذل من واليت، تباركت ربنا وتعاليت.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_56"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم إني أعوذ برضاك من سخطك وأعوذ بمعافاتك من عقوبتك، وأعوذ بك منك لا أحصي ثناء عليك، أنت كما أثنيت على نفسك.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_57"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم إياك نعبد، ولك نصلي ونسجد، وإليك نسعى ونحفد، نرجو رحمتك، ونخشى عذابك، إن عذابك بالكافرين ملحق، اللهم إنا نستعينك، ونستغفرك، ونثني عليك الخير، ولا نكفرك، ونؤمن بك ونخضع لك، ونخلع من يكفرك.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_58"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم تقبل منا إنك أنت السميع العليم وتب علينآ إنك أنت التواب الرحيم. وصلى الله على سيدنا محمد وعلى آله وصحبه وسلم.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_59"
+    },
+    {
+      "type": "prayer",
+      "text": "ملحوظة: دعاء القنوت يكون في الركعة الأخيرة من صلاة الوتر بعد الركوع ، وإذا جعله قبل الركوع فلا بأس ، إلا أنه بعد الركوع أفضل ، ويرفع يديه إلى صدره ولا يرفعها كثيرا . القنوت عند النوازل سنة في جميع الصلوات الخمس وهو في صلاة المغرب والفجر آكد.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_60"
+    },
+    {
+      "type": "section_title",
+      "text": "دعاء خطبة الجمعة",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_61"
+    },
+    {
+      "type": "prayer",
+      "text": "ربنا لا تزغ قلوبنا بعد إذ هديتنا وهب لنا من لدنك رحمة انك أنت الوهاب وأصلح اللهم أحوالنا في الأمور كلها وبلغنا بما يرضيك أمالنا واختم اللهم بالصالحات أعمالنا وبالسعادة أجالنا وتوفنا يا رب وأنت راض عنا.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_62"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم اجعل جمعنا هذا جمعا مباركا مرحوما وتفرقنا من كل شر معصوما.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_63"
+    },
+    {
+      "type": "prayer",
+      "text": "ربنا لا تدع لنا ذنبا إلا غفرته ولا هما إلا فرجته ولا مريضا إلا شفيته ولا ميتا إلا رحمته ولا طالبا أمرا من أمور الخير إلا سهلته له ويسرته.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_64"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم وحد كلمة المسلمين واجمع شملهم واجعلهم يدا واحدة على من سواهم وانصر اللهم المسلمين واخذل الكفرة المشركين أعدائك أعداء الدين.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_65"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم إنا نسألك لولاة أمورنا الصلاح والسداد.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_66"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم كن لهم عونا وخذ بأيديهم إلى الحق والصواب والسداد والرشاد ووفقهم للعمل لما فيه رضاك وما فيه صالح العباد والبلاد.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_67"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم إنا نسألك لبلدنا هذا اللهم اجعله بلدا ءامنا وارزقه من كل الخيرات وجنبه الفتن ما ظهر منها وما بطن وألف اللهم ما بين قلوبنا وبين قلوب أبناء هذا الوطن واجعلهم اللهم يا ربنا باسمك متحابين وعلى نصرة دينك متعاونين.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_68"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم إنا نستعيذ بك من شر ما خلقت ومن كل عين حاسد و نسألك اللهم التوفيق والسداد والهداية والرشاد وحسن العقبى وحسن الميعاد.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_69"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم أسبغ علينا نعمتك وعلى جميع المسلمين واملء اللهم قلوبنا بالإيمان والقناعة والزم جوارحنا العبادة والطاعة واغفر اللهم لنا ولوالدينا ولإخواننا وأشياخنا ولجميع من سبقنا بالإيمان واتنا من لدنك رحمة وهيئ لنا من امرنا رشدا واتنا ربنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_70"
+    },
+    {
+      "type": "prayer",
+      "text": "سبحان ربك رب العزة عما يصفون وسلام على المرسلين والحمد لله رب العالمين.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "adkar-salah.html_71"
+    }
+  ]
+}

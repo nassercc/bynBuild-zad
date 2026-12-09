@@ -1,0 +1,185 @@
+[
+  {
+    "category": "start",
+    "title": "فواتح بداية المجلس",
+    "subtitle": "الفاتحة لحضرة النبي ﷺ وآل البيت والأولياء",
+    "icon": "🤲",
+    "badge": "البداية",
+    "file": "awrad/start/fawatihmajlis.json"
+  },
+  {
+    "category": "start",
+    "title": "فاتحة الأوراد",
+    "subtitle": "مفتاح الحضور المعنوي",
+    "icon": "📖",
+    "file": "awrad/start/fatihat.json"
+  },
+  {
+    "category": "start",
+    "title": "الراتب الشريف",
+    "subtitle": "الصباح والمساء",
+    "icon": "🌅",
+    "file": "awrad/start/ratib.json"
+  },
+  {
+    "category": "start",
+    "title": "التختيم",
+    "subtitle": "تقبل الله صالح الاعمال",
+    "icon": "🤲",
+    "file": "awrad/start/tahyeem.json"
+  },
+  {
+    "category": "days",
+    "title": "ورد الإثنين",
+    "subtitle": "النور الأعظم والكنز المطلسم",
+    "icon": "☽",
+    "badge": "الإثنين",
+    "file": "awrad/days/monday.json"
+  },
+  {
+    "category": "days",
+    "title": "ورد الثلاثاء",
+    "subtitle": "السبع الثاني للاستواء",
+    "icon": "☽",
+    "badge": "الثلاثاء",
+    "file": "awrad/days/tuesday.json"
+  },
+  {
+    "category": "days",
+    "title": "ورد الأربعاء",
+    "subtitle": "السبع الثالث لتوحيد الذات",
+    "icon": "☽",
+    "badge": "الأربعاء",
+    "file": "awrad/days/wednesday.json"
+  },
+  {
+    "category": "days",
+    "title": "ورد الخميس",
+    "subtitle": "التجلي الأكبر والسر الأفخر",
+    "icon": "☽",
+    "badge": "الخميس",
+    "file": "awrad/days/thursday.json"
+  },
+  {
+    "category": "days",
+    "title": "ورد الجمعة",
+    "subtitle": "السبع الخامس للنور الأقدس",
+    "icon": "☼",
+    "badge": "الجمعة",
+    "file": "awrad/days/friday.json"
+  },
+  {
+    "category": "days",
+    "title": "ورد السبت",
+    "subtitle": "السبع السادس وعين اليقين",
+    "icon": "☽",
+    "badge": "السبت",
+    "file": "awrad/days/saturday.json"
+  },
+  {
+    "category": "days",
+    "title": "ورد الأحد",
+    "subtitle": "السبع السابع وسر المحبة",
+    "icon": "☼",
+    "badge": "الأحد",
+    "file": "awrad/days/sunday.json"
+  },
+  {
+    "category": "hizb",
+    "title": "الحصون المنيعة",
+    "subtitle": "الحرز المانع والوقاية",
+    "icon": "🛡️",
+    "file": "awrad/hizb/hisoun.json"
+  },
+  {
+    "category": "hizb",
+    "title": "الحزب المغني",
+    "subtitle": "لسيدي أويس القرني",
+    "icon": "💎",
+    "file": "awrad/hizb/hizb_mughni.json"
+  },
+  {
+    "category": "hizb",
+    "title": "الحزب السيفي",
+    "subtitle": "غيوث المحبة والأنوار",
+    "icon": "📜",
+    "file": "awrad/hizb/syfi.json"
+  },
+  {
+    "category": "Salah",
+    "title": "حزب الصلاه",
+    "subtitle": "بعد صلاه الصبح والمغرب",
+    "icon": "🕌",
+    "file": "awrad/salah/khatim-s.json"
+  },
+  {
+    "category": "Salah",
+    "title": "حزب الصلاه",
+    "subtitle": "الظهر،العصر،العشاء",
+    "icon": "🕌",
+    "file": "awrad/salah/khatim-s1.json"
+  },
+  {
+    "category": "Salah",
+    "title": "أذكار الصلاة",
+    "subtitle": "لا تنس أذكار الصلاة",
+    "icon": "📿",
+    "file": "awrad/salah/adkar-salah.json"
+  },
+  {
+    "category": "adhkar",
+    "title": "أذكار الصباح",
+    "subtitle": "ابدأ يومك بذكر الله",
+    "icon": "🌅",
+    "file": "awrad/adhkar/morning-adhkar.json"
+  },
+  {
+    "category": "adhkar",
+    "title": "أذكار المساء",
+    "subtitle": "اختم يومك بذكر الله",
+    "icon": "🌙",
+    "file": "awrad/adhkar/evening-adhkar.json"
+  },
+  {
+    "category": "adhkar",
+    "title": "أذكار النوم",
+    "subtitle": "اختم يومك بذكر الله",
+    "icon": "🛌",
+    "file": "awrad/adhkar/sleep-adhkar.json"
+  },
+  {
+    "category": "adhkar",
+    "title": "ادعيه نبويه",
+    "subtitle": "عن الرسول ﷺ",
+    "icon": "🤲",
+    "file": "awrad/adhkar/dua-nabawiyya.json"
+  },
+  {
+    "category": "adhkar",
+    "title": "الاستغفار",
+    "subtitle": "عن الرسول ﷺ",
+    "icon": "🙏",
+    "file": "awrad/adhkar/istighfar.json"
+  },
+  {
+    "category": "start",
+    "title": "دعاء ختم القرآن",
+    "subtitle": "نسأل الله القبول",
+    "icon": "📖",
+    "file": "awrad/start/khatm-quran.json"
+  },
+  {
+    "category": "almutawafiy",
+    "title": "دعاء المتوفي",
+    "subtitle": "للرجال",
+    "icon": "🤲",
+    "file": "awrad/almutawafiy/almutawafiy1.json"
+  },
+  {
+    "category": "almutawafiy",
+    "title": "دعاء المتوفي",
+    "subtitle": "للنساء",
+    "icon": "🤲",
+    "file": "awrad/almutawafiy/almutawafiy2.json"
+  }
+]

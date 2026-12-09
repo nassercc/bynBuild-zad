@@ -1,0 +1,167 @@
+{
+  "totalMonths": 27,
+  "months": [
+    {
+      "month": 1,
+      "title": "الشهر الأول",
+      "subtitle": "من سورة الناس إلى سورة النازعات (آية ٣٣)",
+      "file": "hifz_plan/months/month_01.json"
+    },
+    {
+      "month": 2,
+      "title": "الشهر الثاني",
+      "subtitle": "من سورة النازعات (آية ٣٤) إلى آخر سورة المعارج",
+      "file": "hifz_plan/months/month_02.json"
+    },
+    {
+      "month": 3,
+      "title": "الشهر الثالث",
+      "subtitle": "من سورة الحاقة إلى سورة الصف (آية ٥)",
+      "file": "hifz_plan/months/month_03.json"
+    },
+    {
+      "month": 4,
+      "title": "الشهر الرابع",
+      "subtitle": "من سورة الصف إلى سورة الرحمن",
+      "file": "hifz_plan/months/month_04.json"
+    },
+    {
+      "month": 5,
+      "title": "الشهر الخامس",
+      "subtitle": "من سورة الرحمن إلى سورة الطور",
+      "file": "hifz_plan/months/month_05.json"
+    },
+    {
+      "month": 6,
+      "title": "الشهر السادس",
+      "subtitle": "من سورة الطور إلى سورة الأحقاف",
+      "file": "hifz_plan/months/month_06.json"
+    },
+    {
+      "month": 7,
+      "title": "الشهر السابع",
+      "subtitle": "من سورة الأحقاف إلى سورة الشورى",
+      "file": "hifz_plan/months/month_07.json"
+    },
+    {
+      "month": 8,
+      "title": "الشهر الثامن",
+      "subtitle": "من سورة الشورى إلى سورة الزمر",
+      "file": "hifz_plan/months/month_08.json"
+    },
+    {
+      "month": 9,
+      "title": "الشهر التاسع",
+      "subtitle": "من سورة الزمر إلى سورة الصافات",
+      "file": "hifz_plan/months/month_09.json"
+    },
+    {
+      "month": 10,
+      "title": "الشهر العاشر",
+      "subtitle": "من سورة الصافات إلى سورة سبإ",
+      "file": "hifz_plan/months/month_10.json"
+    },
+    {
+      "month": 11,
+      "title": "الشهر الحادي عشر",
+      "subtitle": "من سورة سبإ إلى سورة الروم",
+      "file": "hifz_plan/months/month_11.json"
+    },
+    {
+      "month": 12,
+      "title": "الشهر الثاني عشر",
+      "subtitle": "من سورة الروم إلى سورة النمل",
+      "file": "hifz_plan/months/month_12.json"
+    },
+    {
+      "month": 13,
+      "title": "الشهر الثالث عشر",
+      "subtitle": "من سورة النمل إلى سورة الشعراء",
+      "file": "hifz_plan/months/month_13.json"
+    },
+    {
+      "month": 14,
+      "title": "الشهر الرابع عشر",
+      "subtitle": "من سورة الشعراء إلى سورة النور",
+      "file": "hifz_plan/months/month_14.json"
+    },
+    {
+      "month": 15,
+      "title": "الشهر الخامس عشر",
+      "subtitle": "من سورة النور إلى سورة الأنبياء",
+      "file": "hifz_plan/months/month_15.json"
+    },
+    {
+      "month": 16,
+      "title": "الشهر السادس عشر",
+      "subtitle": "من سورة الأنبياء إلى سورة طه",
+      "file": "hifz_plan/months/month_16.json"
+    },
+    {
+      "month": 17,
+      "title": "الشهر السابع عشر",
+      "subtitle": "من سورة طه إلى سورة الكهف",
+      "file": "hifz_plan/months/month_17.json"
+    },
+    {
+      "month": 18,
+      "title": "الشهر الثامن عشر",
+      "subtitle": "من سورة الكهف إلى سورة النحل",
+      "file": "hifz_plan/months/month_18.json"
+    },
+    {
+      "month": 19,
+      "title": "الشهر التاسع عشر",
+      "subtitle": "من سورة النحل إلى سورة الرعد",
+      "file": "hifz_plan/months/month_19.json"
+    },
+    {
+      "month": 20,
+      "title": "الشهر العشرون",
+      "subtitle": "من سورة الرعد إلى سورة هود",
+      "file": "hifz_plan/months/month_20.json"
+    },
+    {
+      "month": 21,
+      "title": "الشهر الحادي والعشرون",
+      "subtitle": "من سورة هود إلى سورة التوبة",
+      "file": "hifz_plan/months/month_21.json"
+    },
+    {
+      "month": 22,
+      "title": "الشهر الثاني والعشرون",
+      "subtitle": "من سورة التوبة إلى سورة الأعراف",
+      "file": "hifz_plan/months/month_22.json"
+    },
+    {
+      "month": 23,
+      "title": "الشهر الثالث والعشرون",
+      "subtitle": "من سورة الأعراف إلى سورة الأنعام",
+      "file": "hifz_plan/months/month_23.json"
+    },
+    {
+      "month": 24,
+      "title": "الشهر الرابع والعشرون",
+      "subtitle": "من سورة الأنعام إلى سورة النساء",
+      "file": "hifz_plan/months/month_24.json"
+    },
+    {
+      "month": 25,
+      "title": "الشهر الخامس والعشرون",
+      "subtitle": "من سورة النساء إلى سورة آل عمران",
+      "file": "hifz_plan/months/month_25.json"
+    },
+    {
+      "month": 26,
+      "title": "الشهر السادس والعشرون",
+      "subtitle": "من سورة آل عمران إلى سورة البقرة",
+      "file": "hifz_plan/months/month_26.json"
+    },
+    {
+      "month": 27,
+      "title": "الشهر السابع والعشرون",
+      "subtitle": "من سورة البقرة إلى سورة البقرة",
+      "file": "hifz_plan/months/month_27.json"
+    }
+  ]
+}

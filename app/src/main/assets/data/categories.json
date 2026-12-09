@@ -1,0 +1,38 @@
+[
+  {
+    "id": "start",
+    "title": "بداية الأوراد",
+    "order": 1,
+    "collapsed": false
+  },
+  {
+    "id": "days",
+    "title": "أوراد الأيام المباركة",
+    "order": 2,
+    "collapsed": false
+  },
+  {
+    "id": "hizb",
+    "title": "الأحزاب والحصون المنيعة",
+    "order": 3,
+    "collapsed": false
+  },
+  {
+    "id": "Salah",
+    "title": "أحزاب الصلاة",
+    "order": 4,
+    "collapsed": false
+  },
+  {
+    "id": "adhkar",
+    "title": "الأذكار النبوية",
+    "order": 5,
+    "collapsed": false
+  },
+  {
+    "id": "almutawafiy",
+    "title": "دعاء المتوفي",
+    "order": 6,
+    "collapsed": false
+  }
+]

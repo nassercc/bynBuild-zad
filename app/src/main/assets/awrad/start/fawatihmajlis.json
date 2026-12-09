@@ -1,0 +1,254 @@
+{
+  "file": "awrad/start/fawatihmajlis.json",
+  "headerTitle": "فواتح بداية المجلس",
+  "items": [
+    {
+      "type": "prayer",
+      "text": "لهم منا الفاتحه",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_0"
+    },
+    {
+      "type": "prayer",
+      "text": "الْفَاتِحَةُ لِحَضْرَةِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَآلِ بَيْتِهِ الْكِرَامِ الطَّيِّبِينَ الطَّاهِرِينَ",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_1"
+    },
+    {
+      "type": "prayer",
+      "text": "سَيِّدِنَا وَمَوْلَانَا الْإِمَامِ الْحَسَنِ، سَيِّدِنَا وَمَوْلَانَا الْإِمَامِ الْحُسَيْنِ، سَيِّدَتِنَا السَّيِّدَةِ زَيْنَبَ، السَّيِّدَةِ فَاطِمَةَ الزَّهْرَاءِ، سَيِّدِنَا وَمَوْلَانَا الْإِمَامِ عَلِيٍّ، السَّيِّدَةِ نَفِيسَةَ، وَالسَّيِّدَةِ رُقَيَّةَ، وَالسَّيِّدَةِ أُمِّ كُلْثُومٍ",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_2"
+    },
+    {
+      "type": "prayer",
+      "text": "أَسْيَادِنَا آلِ بَيْتِ رَسُولِ اللهِ أَجْمَعِينَ أَحْيَاءً وَمُنْتَقِلِينَ وَمَنْ تَنَاسَلَ مِنْ ذُرِّيَّتِهِمْ مِنَ الْأَوْلِيَاءِ وَالصَّالِحِينَ إِلَى يَوْمِ الدِّينِ",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_3"
+    },
+    {
+      "type": "prayer",
+      "text": "لَهُمْ مِنَّا هَدِيَّةُ ثَوَابِ الْفَاتِحَة",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_4"
+    },
+    {
+      "type": "prayer",
+      "text": "سَيِّدِي أَحْمَدَ بْنِ إِدْرِيسَ صَاحِبِ الْعِلْمِ وَالتَّدْرِيسِ، سَيِّدِنَا عِمْرَانَ",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_5"
+    },
+    {
+      "type": "prayer",
+      "text": "سَيِّدِنَا الْحَاجَ حَسَنٍ عِمْرَانَ، سَيِّدِنَا عَبْدِ الْكَرِيمِ عِمْرَانَ، سَيِّدِنَا يُوسُفَ عِمْرَانَ، سَيِّدِنَا عَبْدِ الْعَزِيزِ عِمْرَانَ، سَيِّدِنَا أَحْمَدَ عِمْرَانَ، سَيِّدِنَا سَعِيدٍ عِمْرَانَ",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_6"
+    },
+    {
+      "type": "prayer",
+      "text": "أَسْيَادِنَا أَوْلَادَ عِمْرَانَ أَجْمَعِينَ أَحْيَاءً وَمُنْتَقِلِينَ وَمَنْ تَنَاسَلَ مِنْ ذُرِّيَّتِهِمْ مِنَ الْأَوْلِيَاءِ وَالصَّالِحِينَ إِلَى يَوْمِ الدِّينِ",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_7"
+    },
+    {
+      "type": "prayer",
+      "text": "لَهُمْ مِنَّا هَدِيَّةُ ثَوَابِ الْفَاتِحَة",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_8"
+    },
+    {
+      "type": "prayer",
+      "text": "سَيِّدِنَا عَبْدِ الْكَرِيمِ، سَيِّدِنَا عَبْدِ النَّاصِرِ، سَيِّدِنَا مُصْطَفَى، وَأَبْنَائِهِمْ وَمَنْ تَنَاسَلَ مِنْ ذُرِّيَّتِهِمْ مِنَ الْأَوْلِيَاءِ وَالصَّالِحِينَ إِلَى يَوْمِ الدِّينِ",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_9"
+    },
+    {
+      "type": "prayer",
+      "text": "اللَّهُمَّ مُدَّنَا مِنْ مَدَدِهِمْ وَاحْشُرْنَا فِي زُمْرَتِهِمْ وَاجْعَلْنَا تَحْتَ لِوَائِهِمْ وَانْظِمْنَا فِي سِلْكِهِمْ",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_10"
+    },
+    {
+      "type": "prayer",
+      "text": "وَارْزُقْنَا الْأَدَبَ وَالْأَخْلَاقَ ظَاهِرًا وَبَاطِنًا مَعَهُمْ يَا رَبَّ الْعَالَمِين بِجَاهِ نَبِيِّهِ الْمُصْطَفَى صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَآلِ بَيْتِهِ الْكِرَامِ الطَّيِّبِينَ الطَّاهِرِينَ",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_11"
+    },
+    {
+      "type": "prayer",
+      "text": "بِسِرِّ ثَوَابِ الْفَاتِحَة",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_12"
+    },
+    {
+      "type": "prayer",
+      "text": "الْفَاتِحَةُ لشَيْخنَا وَأُسْتَاذِنَا وَمُرَبِّي أَرْوَاحَنَا الشَّرِيفِ الْعَفِيفِ التَّقِيُّ النَّقِيِّ الْوَفِي بَابِ الْوُصُولِ إِلَى مَعِيَّةِ الرَّسُولِ وَالْمُنَادَى عَلَى اسْمِهِ فِي رِحَابِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ عَمَّ الشَّيْخ سَيِّدُنَا عَبْدُ النَّاصِرِ نظره لِلَّهِ",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_13"
+    },
+    {
+      "type": "prayer",
+      "text": "بِسِرِّ ثَوَابِ الْفَاتِحَة",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_14"
+    },
+    {
+      "type": "prayer",
+      "text": "الْفَاتِحَةُ لِأَبْنَائِهِ وَمُرِيدِيهِ فِي مَشَارِقِ الْأَرْضِ وَمَغَارِبَهَا وَلِخُلَفَائِهِ وَنُوَّابِهِ...",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_15"
+    },
+    {
+      "type": "prayer",
+      "text": "لَهُمْ مِنَّا هَدِيَّةُ ثَوَابِ الْفَاتِحَة",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_16"
+    },
+    {
+      "type": "prayer",
+      "text": "سَيِّدُنَا عَبْدُ النَّاصِرِ، اللَّهُمَّ مُدَّنَا مِنْ مَدَدِهِ وَاحْشُرْنَا فِي زُمْرَتِهِ وَاجْعَلْنَا تَحْتَ لِوَائِهِ",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_17"
+    },
+    {
+      "type": "prayer",
+      "text": "اللَّهُمَّ شَافِيَهُ وَعَافِيَهُ مِنْ جَمِيعِ الْأَمْرَاضِ الظَّاهِرَةِ وَالْبَاطِنَةِ",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_18"
+    },
+    {
+      "type": "prayer",
+      "text": "اللَّهُمَّ أَنْزِلْ عَلَيْهِ النُّورَ وَالضِّيَاءَ وَالْكَمَالَ فِي هَذِهِ السَّاعَةِ يَا كَرِيمُ",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_19"
+    },
+    {
+      "type": "prayer",
+      "text": "اللَّهُمَّ بَلِّغْ مِنَّا تَحِيَّةً وَسَلَامًا",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_20"
+    },
+    {
+      "type": "prayer",
+      "text": "اللَّهُمَّ بَارِكْ فِيهِ وَفِي ذُرِّيَّتِهِ إِلَى يَوْمِ الدِّينِ يَا رَبَّ الْعَالَمِينَ",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_21"
+    },
+    {
+      "type": "prayer",
+      "text": "و بِسِرِّ ثَوَابِ الْفَاتِحَة",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_22"
+    },
+    {
+      "type": "prayer",
+      "text": "الْفَاتِحَةُ لِإِخْوَانِنَا فِي اللهِ تَعَالَى وَأَحْبَابِنَا فِي اللهِ تَعَالَى وَمَشَايِخِنَا فِي اللهِ تَعَالي",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_23"
+    },
+    {
+      "type": "prayer",
+      "text": "لَهُمْ مِنَّا هَدِيَّةُ ثَوَابِ الْفَاتِحَة",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_24"
+    },
+    {
+      "type": "prayer",
+      "text": "سُكَّانِ هَذِهِ الْبَلْدَةِ وَسُكَّانِ هَذَا الْمَكَانِ وَسَيِّدِنَا الْخَضِرِ وَسَيِّدِنَا إِلْيَاسَ عَلَيْهِمَا السَّلَامُ",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_25"
+    },
+    {
+      "type": "prayer",
+      "text": "لَهُمْ مِنَّا هَدِيَّةُ ثَوَابِ الْفَاتِحَة",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_26"
+    },
+    {
+      "type": "prayer",
+      "text": "جَمِيعِ الْأَوْلِيَاءِ وَالصَّالِحِينَ وَالْمَلَائِكَةِ الْمُقَرَّبِينَ وَالْأَنْبِيَاءِ وَالْمُرْسَلِينَ وَالْعُلَمَاءِ الْعَامِلِينَ، أَنْتَ أَعْلَمُ بِعِدَّتِهِمْ وَبِأَسْمَائِهِمْ",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_27"
+    },
+    {
+      "type": "prayer",
+      "text": "لَهُمْ مِنَّا هَدِيَّةُ ثَوَابِ الْفَاتِحَة",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_28"
+    },
+    {
+      "type": "prayer",
+      "text": "والفاتحه بالقبول",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_29"
+    },
+    {
+      "type": "prayer",
+      "text": "انتقل الى فاتحه الاوراد📖",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "fawatihmajlis.html_30"
+    }
+  ]
+}

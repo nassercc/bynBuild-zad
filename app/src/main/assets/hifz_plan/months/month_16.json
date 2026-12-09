@@ -1,0 +1,399 @@
+{
+  "month": 16,
+  "title": "الشهر السادس عشر",
+  "subtitle": "من سورة الأنبياء إلى سورة طه",
+  "isPlaceholder": true,
+  "note": "جدول مرحلي منظّم — يُستبدل تلقائيًا عند توفر جدول الشهر المصوّر",
+  "days": [
+    {
+      "day": 1,
+      "memorize": {
+        "sura": "الأنبياء",
+        "fromAyah": 15,
+        "toAyah": 21
+      },
+      "link": "1-14",
+      "review": {
+        "fromSura": "المنافقون",
+        "toSura": "الصف"
+      }
+    },
+    {
+      "day": 2,
+      "memorize": {
+        "sura": "الأنبياء",
+        "fromAyah": 22,
+        "toAyah": 28
+      },
+      "link": "1-21",
+      "review": {
+        "fromSura": "الناس",
+        "toSura": "الزلزلة"
+      }
+    },
+    {
+      "day": 3,
+      "memorize": {
+        "sura": "الأنبياء",
+        "fromAyah": 29,
+        "toAyah": 35
+      },
+      "link": "1-28",
+      "review": {
+        "fromSura": "البينة",
+        "toSura": "الفجر"
+      }
+    },
+    {
+      "day": 4,
+      "memorize": {
+        "sura": "الأنبياء",
+        "fromAyah": 36,
+        "toAyah": 42
+      },
+      "link": "1-35",
+      "review": {
+        "fromSura": "الغاشية",
+        "toSura": "المطففين"
+      }
+    },
+    {
+      "day": 5,
+      "memorize": {
+        "sura": "الأنبياء",
+        "fromAyah": 43,
+        "toAyah": 49
+      },
+      "link": "1-42",
+      "review": {
+        "fromSura": "الانفطار",
+        "toSura": "النازعات"
+      }
+    },
+    {
+      "day": 6,
+      "memorize": {
+        "sura": "الأنبياء",
+        "fromAyah": 50,
+        "toAyah": 56
+      },
+      "link": "35-49",
+      "review": {
+        "fromSura": "النبأ",
+        "toSura": "الإنسان"
+      }
+    },
+    {
+      "day": 7,
+      "memorize": {
+        "sura": "الأنبياء",
+        "fromAyah": 57,
+        "toAyah": 63
+      },
+      "link": "42-56",
+      "review": {
+        "fromSura": "القيامة",
+        "toSura": "المدثر"
+      }
+    },
+    {
+      "day": 8,
+      "memorize": {
+        "sura": "الأنبياء",
+        "fromAyah": 64,
+        "toAyah": 70
+      },
+      "link": "49-63",
+      "review": {
+        "fromSura": "المزمل",
+        "toSura": "نوح"
+      }
+    },
+    {
+      "day": 9,
+      "memorize": {
+        "sura": "الأنبياء",
+        "fromAyah": 71,
+        "toAyah": 77
+      },
+      "link": "56-70",
+      "review": {
+        "fromSura": "المعارج",
+        "toSura": "القلم"
+      }
+    },
+    {
+      "day": 10,
+      "memorize": {
+        "sura": "الأنبياء",
+        "fromAyah": 78,
+        "toAyah": 84
+      },
+      "link": "63-77",
+      "review": {
+        "fromSura": "الملك",
+        "toSura": "التغابن"
+      }
+    },
+    {
+      "day": 11,
+      "memorize": {
+        "sura": "الأنبياء",
+        "fromAyah": 85,
+        "toAyah": 91
+      },
+      "link": "70-84",
+      "review": {
+        "fromSura": "المنافقون",
+        "toSura": "الصف"
+      }
+    },
+    {
+      "day": 12,
+      "memorize": {
+        "sura": "الأنبياء",
+        "fromAyah": 92,
+        "toAyah": 98
+      },
+      "link": "77-91",
+      "review": {
+        "fromSura": "الناس",
+        "toSura": "الزلزلة"
+      }
+    },
+    {
+      "day": 13,
+      "memorize": {
+        "sura": "الأنبياء",
+        "fromAyah": 99,
+        "toAyah": 105
+      },
+      "link": "84-98",
+      "review": {
+        "fromSura": "البينة",
+        "toSura": "الفجر"
+      }
+    },
+    {
+      "day": 14,
+      "memorize": {
+        "sura": "الأنبياء",
+        "fromAyah": 106,
+        "toAyah": null
+      },
+      "link": "91-105",
+      "review": {
+        "fromSura": "الغاشية",
+        "toSura": "المطففين"
+      }
+    },
+    {
+      "day": 15,
+      "memorize": {
+        "sura": "طه",
+        "fromAyah": 1,
+        "toAyah": 7
+      },
+      "link": null,
+      "review": {
+        "fromSura": "الانفطار",
+        "toSura": "النازعات"
+      }
+    },
+    {
+      "day": 16,
+      "memorize": {
+        "sura": "طه",
+        "fromAyah": 8,
+        "toAyah": 14
+      },
+      "link": "1-7",
+      "review": {
+        "fromSura": "النبأ",
+        "toSura": "الإنسان"
+      }
+    },
+    {
+      "day": 17,
+      "memorize": {
+        "sura": "طه",
+        "fromAyah": 15,
+        "toAyah": 21
+      },
+      "link": "1-14",
+      "review": {
+        "fromSura": "القيامة",
+        "toSura": "المدثر"
+      }
+    },
+    {
+      "day": 18,
+      "memorize": {
+        "sura": "طه",
+        "fromAyah": 22,
+        "toAyah": 28
+      },
+      "link": "1-21",
+      "review": {
+        "fromSura": "المزمل",
+        "toSura": "نوح"
+      }
+    },
+    {
+      "day": 19,
+      "memorize": {
+        "sura": "طه",
+        "fromAyah": 29,
+        "toAyah": 36
+      },
+      "link": "1-28",
+      "review": {
+        "fromSura": "المعارج",
+        "toSura": "القلم"
+      }
+    },
+    {
+      "day": 20,
+      "memorize": {
+        "sura": "طه",
+        "fromAyah": 37,
+        "toAyah": 43
+      },
+      "link": "1-36",
+      "review": {
+        "fromSura": "الملك",
+        "toSura": "التغابن"
+      }
+    },
+    {
+      "day": 21,
+      "memorize": {
+        "sura": "طه",
+        "fromAyah": 44,
+        "toAyah": 50
+      },
+      "link": "1-43",
+      "review": {
+        "fromSura": "المنافقون",
+        "toSura": "الصف"
+      }
+    },
+    {
+      "day": 22,
+      "memorize": {
+        "sura": "طه",
+        "fromAyah": 51,
+        "toAyah": 57
+      },
+      "link": "36-50",
+      "review": {
+        "fromSura": "الناس",
+        "toSura": "الزلزلة"
+      }
+    },
+    {
+      "day": 23,
+      "memorize": {
+        "sura": "طه",
+        "fromAyah": 58,
+        "toAyah": 64
+      },
+      "link": "43-57",
+      "review": {
+        "fromSura": "البينة",
+        "toSura": "الفجر"
+      }
+    },
+    {
+      "day": 24,
+      "memorize": {
+        "sura": "طه",
+        "fromAyah": 65,
+        "toAyah": 71
+      },
+      "link": "50-64",
+      "review": {
+        "fromSura": "الغاشية",
+        "toSura": "المطففين"
+      }
+    },
+    {
+      "day": 25,
+      "memorize": {
+        "sura": "طه",
+        "fromAyah": 72,
+        "toAyah": 78
+      },
+      "link": "57-71",
+      "review": {
+        "fromSura": "الانفطار",
+        "toSura": "النازعات"
+      }
+    },
+    {
+      "day": 26,
+      "memorize": {
+        "sura": "طه",
+        "fromAyah": 79,
+        "toAyah": 85
+      },
+      "link": "64-78",
+      "review": {
+        "fromSura": "النبأ",
+        "toSura": "الإنسان"
+      }
+    },
+    {
+      "day": 27,
+      "memorize": {
+        "sura": "طه",
+        "fromAyah": 86,
+        "toAyah": 92
+      },
+      "link": "71-85",
+      "review": {
+        "fromSura": "القيامة",
+        "toSura": "المدثر"
+      }
+    },
+    {
+      "day": 28,
+      "memorize": {
+        "sura": "طه",
+        "fromAyah": 93,
+        "toAyah": 99
+      },
+      "link": "78-92",
+      "review": {
+        "fromSura": "المزمل",
+        "toSura": "نوح"
+      }
+    },
+    {
+      "day": 29,
+      "memorize": {
+        "sura": "طه",
+        "fromAyah": 100,
+        "toAyah": 107
+      },
+      "link": "85-99",
+      "review": {
+        "fromSura": "المعارج",
+        "toSura": "القلم"
+      }
+    },
+    {
+      "day": 30,
+      "memorize": {
+        "sura": "طه",
+        "fromAyah": 108,
+        "toAyah": 114
+      },
+      "link": "93-107",
+      "review": {
+        "fromSura": "الملك",
+        "toSura": "التغابن"
+      }
+    }
+  ]
+}

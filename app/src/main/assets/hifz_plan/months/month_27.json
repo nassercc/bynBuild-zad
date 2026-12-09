@@ -1,0 +1,399 @@
+{
+  "month": 27,
+  "title": "الشهر السابع والعشرون",
+  "subtitle": "من سورة البقرة إلى سورة البقرة",
+  "isPlaceholder": true,
+  "note": "جدول مرحلي منظّم — يُستبدل تلقائيًا عند توفر جدول الشهر المصوّر",
+  "days": [
+    {
+      "day": 1,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 78,
+        "toAyah": 84
+      },
+      "link": "63-77",
+      "review": {
+        "fromSura": "الغاشية",
+        "toSura": "المطففين"
+      }
+    },
+    {
+      "day": 2,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 85,
+        "toAyah": 91
+      },
+      "link": "70-84",
+      "review": {
+        "fromSura": "الانفطار",
+        "toSura": "النازعات"
+      }
+    },
+    {
+      "day": 3,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 92,
+        "toAyah": 98
+      },
+      "link": "77-91",
+      "review": {
+        "fromSura": "النبأ",
+        "toSura": "الإنسان"
+      }
+    },
+    {
+      "day": 4,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 99,
+        "toAyah": 105
+      },
+      "link": "84-98",
+      "review": {
+        "fromSura": "القيامة",
+        "toSura": "المدثر"
+      }
+    },
+    {
+      "day": 5,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 106,
+        "toAyah": 112
+      },
+      "link": "91-105",
+      "review": {
+        "fromSura": "المزمل",
+        "toSura": "نوح"
+      }
+    },
+    {
+      "day": 6,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 113,
+        "toAyah": 119
+      },
+      "link": "98-112",
+      "review": {
+        "fromSura": "المعارج",
+        "toSura": "القلم"
+      }
+    },
+    {
+      "day": 7,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 120,
+        "toAyah": 126
+      },
+      "link": "105-119",
+      "review": {
+        "fromSura": "الملك",
+        "toSura": "التغابن"
+      }
+    },
+    {
+      "day": 8,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 127,
+        "toAyah": 133
+      },
+      "link": "112-126",
+      "review": {
+        "fromSura": "المنافقون",
+        "toSura": "الصف"
+      }
+    },
+    {
+      "day": 9,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 134,
+        "toAyah": 140
+      },
+      "link": "119-133",
+      "review": {
+        "fromSura": "الناس",
+        "toSura": "الزلزلة"
+      }
+    },
+    {
+      "day": 10,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 141,
+        "toAyah": 146
+      },
+      "link": "126-140",
+      "review": {
+        "fromSura": "البينة",
+        "toSura": "الفجر"
+      }
+    },
+    {
+      "day": 11,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 147,
+        "toAyah": 153
+      },
+      "link": "132-146",
+      "review": {
+        "fromSura": "الغاشية",
+        "toSura": "المطففين"
+      }
+    },
+    {
+      "day": 12,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 154,
+        "toAyah": 160
+      },
+      "link": "139-153",
+      "review": {
+        "fromSura": "الانفطار",
+        "toSura": "النازعات"
+      }
+    },
+    {
+      "day": 13,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 161,
+        "toAyah": 167
+      },
+      "link": "146-160",
+      "review": {
+        "fromSura": "النبأ",
+        "toSura": "الإنسان"
+      }
+    },
+    {
+      "day": 14,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 168,
+        "toAyah": 174
+      },
+      "link": "153-167",
+      "review": {
+        "fromSura": "القيامة",
+        "toSura": "المدثر"
+      }
+    },
+    {
+      "day": 15,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 175,
+        "toAyah": 181
+      },
+      "link": "160-174",
+      "review": {
+        "fromSura": "المزمل",
+        "toSura": "نوح"
+      }
+    },
+    {
+      "day": 16,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 182,
+        "toAyah": 188
+      },
+      "link": "167-181",
+      "review": {
+        "fromSura": "المعارج",
+        "toSura": "القلم"
+      }
+    },
+    {
+      "day": 17,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 189,
+        "toAyah": 195
+      },
+      "link": "174-188",
+      "review": {
+        "fromSura": "الملك",
+        "toSura": "التغابن"
+      }
+    },
+    {
+      "day": 18,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 196,
+        "toAyah": 202
+      },
+      "link": "181-195",
+      "review": {
+        "fromSura": "المنافقون",
+        "toSura": "الصف"
+      }
+    },
+    {
+      "day": 19,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 203,
+        "toAyah": 209
+      },
+      "link": "188-202",
+      "review": {
+        "fromSura": "الناس",
+        "toSura": "الزلزلة"
+      }
+    },
+    {
+      "day": 20,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 210,
+        "toAyah": 216
+      },
+      "link": "195-209",
+      "review": {
+        "fromSura": "البينة",
+        "toSura": "الفجر"
+      }
+    },
+    {
+      "day": 21,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 217,
+        "toAyah": 223
+      },
+      "link": "202-216",
+      "review": {
+        "fromSura": "الغاشية",
+        "toSura": "المطففين"
+      }
+    },
+    {
+      "day": 22,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 224,
+        "toAyah": 230
+      },
+      "link": "209-223",
+      "review": {
+        "fromSura": "الانفطار",
+        "toSura": "النازعات"
+      }
+    },
+    {
+      "day": 23,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 231,
+        "toAyah": 237
+      },
+      "link": "216-230",
+      "review": {
+        "fromSura": "النبأ",
+        "toSura": "الإنسان"
+      }
+    },
+    {
+      "day": 24,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 238,
+        "toAyah": 244
+      },
+      "link": "223-237",
+      "review": {
+        "fromSura": "القيامة",
+        "toSura": "المدثر"
+      }
+    },
+    {
+      "day": 25,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 245,
+        "toAyah": 251
+      },
+      "link": "230-244",
+      "review": {
+        "fromSura": "المزمل",
+        "toSura": "نوح"
+      }
+    },
+    {
+      "day": 26,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 252,
+        "toAyah": 258
+      },
+      "link": "237-251",
+      "review": {
+        "fromSura": "المعارج",
+        "toSura": "القلم"
+      }
+    },
+    {
+      "day": 27,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 259,
+        "toAyah": 265
+      },
+      "link": "244-258",
+      "review": {
+        "fromSura": "الملك",
+        "toSura": "التغابن"
+      }
+    },
+    {
+      "day": 28,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 266,
+        "toAyah": 272
+      },
+      "link": "251-265",
+      "review": {
+        "fromSura": "المنافقون",
+        "toSura": "الصف"
+      }
+    },
+    {
+      "day": 29,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 273,
+        "toAyah": 279
+      },
+      "link": "258-272",
+      "review": {
+        "fromSura": "الناس",
+        "toSura": "الزلزلة"
+      }
+    },
+    {
+      "day": 30,
+      "memorize": {
+        "sura": "البقرة",
+        "fromAyah": 280,
+        "toAyah": null
+      },
+      "link": "265-279",
+      "review": {
+        "fromSura": "البينة",
+        "toSura": "الفجر"
+      }
+    }
+  ]
+}

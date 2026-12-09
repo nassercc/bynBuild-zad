@@ -1,0 +1,405 @@
+{
+  "month": 1,
+  "title": "الشهر الأول",
+  "subtitle": "من سورة الناس إلى سورة النازعات (آية ٣٣)",
+  "isPlaceholder": false,
+  "note": null,
+  "days": [
+    {
+      "day": 1,
+      "memorize": {
+        "sura": "الناس",
+        "fromAyah": 1,
+        "toAyah": null,
+        "toSura": "الماعون"
+      },
+      "link": null,
+      "review": {
+        "fromSura": "الفاتحة",
+        "toSura": "الفاتحة"
+      }
+    },
+    {
+      "day": 2,
+      "memorize": {
+        "sura": "قريش",
+        "fromAyah": 1,
+        "toAyah": null,
+        "toSura": "العصر"
+      },
+      "link": null,
+      "review": {
+        "fromSura": "الناس",
+        "toSura": "المسد"
+      }
+    },
+    {
+      "day": 3,
+      "memorize": {
+        "sura": "التكاثر",
+        "fromAyah": 1,
+        "toAyah": null,
+        "toSura": "القارعة"
+      },
+      "link": null,
+      "review": {
+        "fromSura": "النصر",
+        "toSura": "الماعون"
+      }
+    },
+    {
+      "day": 4,
+      "memorize": {
+        "sura": "العاديات",
+        "fromAyah": 1,
+        "toAyah": null,
+        "toSura": "الزلزلة"
+      },
+      "link": null,
+      "review": {
+        "fromSura": "قريش",
+        "toSura": "الهمزة"
+      }
+    },
+    {
+      "day": 5,
+      "memorize": {
+        "sura": "البينة",
+        "fromAyah": 1,
+        "toAyah": null
+      },
+      "link": null,
+      "review": {
+        "fromSura": "العصر",
+        "toSura": "التكاثر"
+      }
+    },
+    {
+      "day": 6,
+      "memorize": {
+        "sura": "القدر",
+        "fromAyah": 1,
+        "toAyah": null,
+        "toSura": "العلق"
+      },
+      "link": null,
+      "review": {
+        "fromSura": "القارعة",
+        "toSura": "العاديات"
+      }
+    },
+    {
+      "day": 7,
+      "memorize": {
+        "sura": "التين",
+        "fromAyah": 1,
+        "toAyah": null,
+        "toSura": "الضحى"
+      },
+      "link": null,
+      "review": {
+        "fromSura": "الزلزلة",
+        "toSura": "البينة"
+      }
+    },
+    {
+      "day": 8,
+      "memorize": {
+        "sura": "الليل",
+        "fromAyah": 1,
+        "toAyah": null
+      },
+      "link": null,
+      "review": {
+        "fromSura": "القدر",
+        "toSura": "العلق"
+      }
+    },
+    {
+      "day": 9,
+      "memorize": {
+        "sura": "الشمس",
+        "fromAyah": 1,
+        "toAyah": null
+      },
+      "link": null,
+      "review": {
+        "fromSura": "التين",
+        "toSura": "الضحى"
+      }
+    },
+    {
+      "day": 10,
+      "memorize": {
+        "sura": "البلد",
+        "fromAyah": 1,
+        "toAyah": null
+      },
+      "link": null,
+      "review": {
+        "fromSura": "الليل",
+        "toSura": "الشمس"
+      }
+    },
+    {
+      "day": 11,
+      "memorize": {
+        "sura": "الفجر",
+        "fromAyah": 1,
+        "toAyah": 14
+      },
+      "link": null,
+      "review": {
+        "fromSura": "الناس",
+        "toSura": "قريش"
+      }
+    },
+    {
+      "day": 12,
+      "memorize": {
+        "sura": "الفجر",
+        "fromAyah": 15,
+        "toAyah": null
+      },
+      "link": "1-14",
+      "review": {
+        "fromSura": "الفيل",
+        "toSura": "القارعة"
+      }
+    },
+    {
+      "day": 13,
+      "memorize": {
+        "sura": "الغاشية",
+        "fromAyah": 1,
+        "toAyah": 16
+      },
+      "link": null,
+      "review": {
+        "fromSura": "العاديات",
+        "toSura": "البينة"
+      }
+    },
+    {
+      "day": 14,
+      "memorize": {
+        "sura": "الغاشية",
+        "fromAyah": 17,
+        "toAyah": null
+      },
+      "link": "1-16",
+      "review": {
+        "fromSura": "القدر",
+        "toSura": "التين"
+      }
+    },
+    {
+      "day": 15,
+      "memorize": {
+        "sura": "الأعلى",
+        "fromAyah": 1,
+        "toAyah": null
+      },
+      "link": null,
+      "review": {
+        "fromSura": "الشرح",
+        "toSura": "الليل"
+      }
+    },
+    {
+      "day": 16,
+      "memorize": {
+        "sura": "الطارق",
+        "fromAyah": 1,
+        "toAyah": null
+      },
+      "link": null,
+      "review": {
+        "fromSura": "الشمس",
+        "toSura": "البلد"
+      }
+    },
+    {
+      "day": 17,
+      "memorize": {
+        "sura": "البروج",
+        "fromAyah": 1,
+        "toAyah": 10
+      },
+      "link": null,
+      "review": {
+        "fromSura": "الفجر",
+        "toSura": "الغاشية"
+      }
+    },
+    {
+      "day": 18,
+      "memorize": {
+        "sura": "البروج",
+        "fromAyah": 11,
+        "toAyah": null
+      },
+      "link": "1-10",
+      "review": {
+        "fromSura": "الأعلى",
+        "toSura": "الطارق"
+      }
+    },
+    {
+      "day": 19,
+      "memorize": {
+        "sura": "الانشقاق",
+        "fromAyah": 1,
+        "toAyah": 15
+      },
+      "link": null,
+      "review": {
+        "fromSura": "الناس",
+        "toSura": "العصر"
+      }
+    },
+    {
+      "day": 20,
+      "memorize": {
+        "sura": "الانشقاق",
+        "fromAyah": 16,
+        "toAyah": null
+      },
+      "link": "1-15",
+      "review": {
+        "fromSura": "التكاثر",
+        "toSura": "القدر"
+      }
+    },
+    {
+      "day": 21,
+      "memorize": {
+        "sura": "المطففين",
+        "fromAyah": 1,
+        "toAyah": 17
+      },
+      "link": null,
+      "review": {
+        "fromSura": "العلق",
+        "toSura": "الليل"
+      }
+    },
+    {
+      "day": 22,
+      "memorize": {
+        "sura": "المطففين",
+        "fromAyah": 18,
+        "toAyah": 28
+      },
+      "link": "1-17",
+      "review": {
+        "fromSura": "الشمس",
+        "toSura": "الغاشية"
+      }
+    },
+    {
+      "day": 23,
+      "memorize": {
+        "sura": "المطففين",
+        "fromAyah": 29,
+        "toAyah": null
+      },
+      "link": "1-28",
+      "review": {
+        "fromSura": "الأعلى",
+        "toSura": "الانشقاق"
+      }
+    },
+    {
+      "day": 24,
+      "memorize": {
+        "sura": "الانفطار",
+        "fromAyah": 1,
+        "toAyah": null
+      },
+      "link": null,
+      "review": {
+        "fromSura": "الناس",
+        "toSura": "العصر"
+      }
+    },
+    {
+      "day": 25,
+      "memorize": {
+        "sura": "التكوير",
+        "fromAyah": 1,
+        "toAyah": 14
+      },
+      "link": null,
+      "review": {
+        "fromSura": "التكاثر",
+        "toSura": "القدر"
+      }
+    },
+    {
+      "day": 26,
+      "memorize": {
+        "sura": "التكوير",
+        "fromAyah": 15,
+        "toAyah": null
+      },
+      "link": "1-14",
+      "review": {
+        "fromSura": "العلق",
+        "toSura": "الليل"
+      }
+    },
+    {
+      "day": 27,
+      "memorize": {
+        "sura": "عبس",
+        "fromAyah": 1,
+        "toAyah": 23
+      },
+      "link": null,
+      "review": {
+        "fromSura": "الشمس",
+        "toSura": "الغاشية"
+      }
+    },
+    {
+      "day": 28,
+      "memorize": {
+        "sura": "عبس",
+        "fromAyah": 24,
+        "toAyah": null
+      },
+      "link": "1-23",
+      "review": {
+        "fromSura": "الأعلى",
+        "toSura": "الانشقاق"
+      }
+    },
+    {
+      "day": 29,
+      "memorize": {
+        "sura": "النازعات",
+        "fromAyah": 1,
+        "toAyah": 14
+      },
+      "link": null,
+      "review": {
+        "fromSura": "المطففين",
+        "toSura": "التكوير"
+      }
+    },
+    {
+      "day": 30,
+      "memorize": {
+        "sura": "النازعات",
+        "fromAyah": 15,
+        "toAyah": 33
+      },
+      "link": "1-14",
+      "review": {
+        "fromSura": "الناس",
+        "toSura": "الزلزلة"
+      }
+    }
+  ]
+}

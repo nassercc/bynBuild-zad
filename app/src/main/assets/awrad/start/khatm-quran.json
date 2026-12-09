@@ -1,0 +1,94 @@
+{
+  "file": "awrad/start/khatm-quran.json",
+  "headerTitle": "دعاء-ختم-القرآن-الكريم",
+  "items": [
+    {
+      "type": "prayer",
+      "text": "اللهم ارحمني بالقرءان واجعله لي إماما ونورا وهدى ورحمة *",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "khatm-quran.html_0"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم ذكرني منه مانسيت وعلمني منه ماجهلت وارزقني تلاوته آناء الليل وأطراف النهار واجعله لي حجة يارب العالمين *",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "khatm-quran.html_1"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم أصلح لي ديني الذي هو عصمة أمري، وأصلح لي دنياي التي فيها معاشي، وأصلح لي آخرتي التي فيها معادي، واجعل الحياة زيادة لي في كل خير واجعل الموت راحة لي من كل شر *",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "khatm-quran.html_2"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم اجعل خير عمري آخره وخير عملي خواتمه وخير أيامي يوم ألقاك فيه *",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "khatm-quran.html_3"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم إني أسألك عيشة هنية وميتة سوية ومردا غير مخز ولا فاضح *",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "khatm-quran.html_4"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم إني أسألك خير المسألة وخير الدعاء وخير النجاح وخير العلم وخير العمل وخير الثواب وخير الحياة وخير الممات وثبتني وثقل موازيني وحقق إيماني وارفع درجتي وتقبل صلاتي واغفر خطيئاتي وأسألك العلا من الجنة *",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "khatm-quran.html_5"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم إني أسألك موجبات رحمتك وعزائم مغفرتك والسلامة من كل إثم والغنيمة من كل بر والفوز بالجنة والنجاة من النار *",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "khatm-quran.html_6"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم أحسن عاقبتنا في الأمور كلها، وأجرنا من خزي الدنيا وعذاب الآخرة *",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "khatm-quran.html_7"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم اقسم لنا من خشيتك ماتحول به بيننا وبين معصيتك ومن طاعتك ماتبلغنا بها جنتك ومن اليقين ماتهون به علينا مصائب الدنيا ومتعنا بأسماعنا وأبصارنا وقوتنا ماأحييتنا واجعله الوارث منا واجعل ثأرنا على من ظلمنا وانصرنا على من عادانا ولا تجعل مصيبتنا في ديننا ولا تجعل الدنيا أكبر همنا ولا مبلغ علمنا ولا تسلط علينا من لا يرحمنا *",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "khatm-quran.html_8"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم لا تدع لنا ذنبا إلا غفرته ولا هما إلا فرجته ولا دينا إلا قضيته ولا حاجة من حوائج الدنيا والآخرة إلا قضيتها ياأرحم الراحمين *",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "khatm-quran.html_9"
+    },
+    {
+      "type": "prayer",
+      "text": "ربنا آتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار وصلى الله على سيدنا ونبينا محمد وعلى آله وأصحابه الأخيار وسلم تسليما كثيرا.",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "khatm-quran.html_10"
+    }
+  ]
+}

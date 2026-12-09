@@ -1,0 +1,230 @@
+{
+  "file": "awrad/adhkar/istighfar.json",
+  "headerTitle": "الاستغفار",
+  "items": [
+    {
+      "type": "prayer",
+      "text": "استغفر الله",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_0"
+    },
+    {
+      "type": "prayer",
+      "text": "استغفر الله العظيم",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_1"
+    },
+    {
+      "type": "prayer",
+      "text": "استغفر الله العظيم واتوب اليه",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_2"
+    },
+    {
+      "type": "prayer",
+      "text": "استغفر الله العظيم الذي لا اله الا هو الحي القيوم واتوب اليه",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_3"
+    },
+    {
+      "type": "prayer",
+      "text": "ربي اغفر لي",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_4"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم إني ظلمت نفسي فاغفر لي فإنه لا يغفر الذنوب الا انت",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_5"
+    },
+    {
+      "type": "prayer",
+      "text": "رب اغفر لي وتب عليّ إنك أنت التواب الغفور (أو) التواب الرحيم",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_6"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم إني ظلمت نفسي ظلماً كثيراً ولا يغفر الذنوب إلا انت، فاغفر لي مغفرةً من عندك، وارحمني إنك أنت الغفور الرحيم",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_7"
+    },
+    {
+      "type": "prayer",
+      "text": "سبحانك اللهم وبحمدك أشهد ان لا اله الا انت أستغفرك وأتوب إليك",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_8"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم أنت ربي لا إله إلا أنت خلقتني وأنا عبدك وأنا على عهدك ووعدك ما استطعت أعوذ بك من شر ما صنعت أبوء لك بنعمتك علي وأبوء لك بذنبي فاغفر لي فإنه لا يغفر الذنوب إلا أنت",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_9"
+    },
+    {
+      "type": "prayer",
+      "text": "رب اغفر لي خطيئتي وجهلي وإسرافي في أمري كله وما أنت أعلم به مني، اللهم اغفر لي خطاياي وعمدي وجهلي وهزلي وكل ذلك عندي، اللهم اغفر لي ما قدمت وما أخرت وما أسررت وما أعلنت أنت المقدم وأنت المؤخر وأنت على كل شيء قدير",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_10"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم اغفر لي ما قدمت وما أخرت وما أسررت وما أعلنت أنت المقدم وأنت المؤخر وأنت على كل شيء قدير",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_11"
+    },
+    {
+      "type": "prayer",
+      "text": "ربنا اغفر لنا ذنوبنا وإسرافنا في أمرنا وثبت أقدامنا وانصرنا على القوم الكافرين (آل عمران 147)",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_12"
+    },
+    {
+      "type": "prayer",
+      "text": "ربنا إننا آمنا فاغفر لنا ذنوبنا وقنا عذاب النار (آل عمران 16)",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_13"
+    },
+    {
+      "type": "prayer",
+      "text": "ربنا ما خلقت هذا باطلاً سبحانك فقنا عذاب النار * ربنا إنك من تدخل النار فقد أخزيته وما للظالمين من أنصار * ربنا إننا سمعنا منادياً ينادي للإيمان أن آمنوا بربكم فآمنا ربنا فاغفر لنا ذنوبنا وكفر عنا سيئاتنا وتوفنا مع الأبرار (آل عمران 191-193)",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_14"
+    },
+    {
+      "type": "prayer",
+      "text": "ربنا آمنا فاغفر لنا وارحمنا وأنت خير الراحمين (المؤمنون 109)",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_15"
+    },
+    {
+      "type": "prayer",
+      "text": "وقل رب اغفر وارحم وأنت خير الراحمين (المؤمنون 118)",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_16"
+    },
+    {
+      "type": "prayer",
+      "text": "ربنا أتمم لنا نورنا واغفر لنا إنك على كل شيء قدير (التحريم 8)",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_17"
+    },
+    {
+      "type": "prayer",
+      "text": "رب اغفر لي ولوالدي ولمن دخل بيتي مؤمناً وللمؤمنين والمؤمنات ولا تزد الظالمين إلا تبارا (نوح 28)",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_18"
+    },
+    {
+      "type": "prayer",
+      "text": "ربي اغفر لي ولوالدي",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_19"
+    },
+    {
+      "type": "prayer",
+      "text": "رب اغفر لي ولوالدي وللمسلمين والمسلمات والمؤمنين والمؤمنات الأحياء منهم والأموات",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_20"
+    },
+    {
+      "type": "prayer",
+      "text": "اللهم اغفر لنا وارحمنا وتب علينا إنك أنت التواب الرحيم",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_21"
+    },
+    {
+      "type": "prayer",
+      "text": "أستغفر الله وأتوب إليه",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_22"
+    },
+    {
+      "type": "prayer",
+      "text": "استغفر الله استغفر الله استغفر الله اللهم أنت السلام ومنك السلام تباركت ياذا الجلال والإكرام",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_23"
+    },
+    {
+      "type": "prayer",
+      "text": "أستغفر الله العظيم من كل ذنبٍ عظيم",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_24"
+    },
+    {
+      "type": "prayer",
+      "text": "استغفر الله عدد خلقه ورضى نفسه وزنة عرشه ومداد كلماته",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_25"
+    },
+    {
+      "type": "prayer",
+      "text": "ربِّ اغفر لي و لوالديّ ربِّ ارحمهما كما ربّياني صغيراً",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_26"
+    },
+    {
+      "type": "prayer",
+      "text": "استغفر الله عدد ما خلق، استغفر الله ملئ ما خلق، استغفر الله عدد ما في الارض والسماء، استغفر الله ملئ ما في الارض والسماء، استغفر الله عدد ما أحصى كتابه، استغفر الله ملئ ما أحصى كتابه، استغفر الله عدد كل شيء، استغفر الله ملئ كل شيء",
+      "repeatLabel": null,
+      "targetCount": 0,
+      "note": null,
+      "id": "istighfar.html_27"
+    }
+  ]
+}
