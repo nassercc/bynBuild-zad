@@ -29,7 +29,7 @@ jobs:
         run: gradle :app:assembleDebug --no-daemon --stacktrace
 
       - name: Verify APK (manifest, assets, fonts, signature)
-        run: ./scripts/verify_apk.sh
+        run: bash scripts/verify_apk.sh
 
       - name: Publish report to job summary
         if: always()
