@@ -11,7 +11,8 @@ ok()   { log "PASS: $*"; }
 bad()  { log "FAIL: $*"; FAILED=1; }
 
 [ -f "$APK" ] && ok "app-debug.apk موجود ($(stat -c %s "$APK") bytes)" || { bad "APK غير موجود"; exit 1; }
-unzip -Z1 "$APK" | grep -q '^classes.dex$' && ok "classes.dex موجود" || bad "classes.dex مفقود"
+unzip -Z1 "$APK" > apk_list.txt
+grep -qx 'classes.dex' apk_list.txt && ok "classes.dex موجود" || bad "classes.dex مفقود"
 
 if [ "${SKIP_AAPT:-0}" != "1" ]; then
   BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
@@ -49,5 +50,13 @@ unzip -Z1 "$APK" | grep '\.ttf$' | while IFS= read -r e; do unzip -p "$APK" "$e"
 cut -d' ' -f1 third_party/fonts.sha256 | sort > expected_fonts.txt
 diff -q apk_fonts.txt expected_fonts.txt >/dev/null && ok "الخطوط المضمّنة في APK مطابقة للبصمات المثبتة ($(wc -l < apk_fonts.txt) خطوط)" || bad "الخطوط في APK لا تطابق البصمات"
 
+if [ "$FAILED" != 0 ]; then
+  log "---------- تشخيص الفشل ----------"
+  log "أسطر FAIL:"; grep '^FAIL' "$REPORT" | tee -a /dev/null
+  for f in badging.txt manifest.txt; do
+    [ -f "$f" ] && { log "--- $f (أول 60 سطرًا)"; head -60 "$f" | tee -a "$REPORT"; }
+  done
+  [ -f resources.txt ] && { log "--- موارد الخطوط"; grep -m12 'font/' resources.txt | tee -a "$REPORT"; }
+fi
 [ "$FAILED" = 0 ] && log "RESULT: SUCCESS" || log "RESULT: FAILED"
 exit "$FAILED"
