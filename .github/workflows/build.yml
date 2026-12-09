@@ -8,6 +8,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Verify embedded fonts (SHA-256 pinned)
+        run: sha256sum -c third_party/fonts.sha256
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -16,9 +20,27 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.10.2"
+
       - name: Build debug APK
         run: gradle :app:assembleDebug --no-daemon --stacktrace
+
+      - name: Verify APK (manifest, assets, fonts, signature)
+        run: ./scripts/verify_apk.sh
+
+      - name: Publish report to job summary
+        if: always()
+        run: |
+          [ -f build-report.txt ] && { echo '### APK verification'; echo '```'; cat build-report.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY" || true
+
       - uses: actions/upload-artifact@v4
         with:
           name: zad-al-dhakireen-apk
           path: app/build/outputs/apk/debug/*.apk
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: build-report
+          path: |
+            build-report.txt
+            badging.txt
+            manifest.txt
