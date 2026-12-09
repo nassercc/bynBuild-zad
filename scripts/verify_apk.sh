@@ -21,7 +21,7 @@ if [ "${SKIP_AAPT:-0}" != "1" ]; then
   "$BT/aapt2" dump badging "$APK" > badging.txt
   chk() { grep -q -- "$2" badging.txt && ok "$1" || bad "$1"; }
   chk "اسم الحزمة com.zad.dhakireen" "package: name='com.zad.dhakireen'"
-  chk "minSdk 26" "sdkVersion:'26'"
+  chk "minSdk 26" "\(minSdkVersion\|sdkVersion\):'26'"
   chk "targetSdk 35" "targetSdkVersion:'35'"
   chk "صلاحية VIBRATE" "uses-permission: name='android.permission.VIBRATE'"
   chk "النشاط الرئيسي (launchable)" "launchable-activity: name='com.zad.dhakireen.MainActivity'"
