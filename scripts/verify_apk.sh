@@ -1,16 +1,17 @@
 #!/usr/bin/env bash
 # يتحقق من APK الناتج فعليًا ويكتب build-report.txt. أي فشل = خروج برمز غير صفري.
+# آخر سطر في السجل يسرد أسماء الفحوص الفاشلة دائمًا.
 set -uo pipefail
 APK="${APK:-app/build/outputs/apk/debug/app-debug.apk}"
 SRC=app/src/main/assets
 REPORT=build-report.txt
 : > "$REPORT"
-FAILED=0
+FAILS=()
 log()  { echo "$*" | tee -a "$REPORT"; }
 ok()   { log "PASS: $*"; }
-bad()  { log "FAIL: $*"; FAILED=1; }
+bad()  { log "FAIL: $*"; FAILS+=("$*"); }
 
-[ -f "$APK" ] && ok "app-debug.apk موجود ($(stat -c %s "$APK") bytes)" || { bad "APK غير موجود"; exit 1; }
+[ -f "$APK" ] && ok "app-debug.apk موجود ($(stat -c %s "$APK") bytes)" || { bad "APK غير موجود"; log "RESULT: FAILED — ${FAILS[*]}"; exit 1; }
 unzip -Z1 "$APK" > apk_list.txt
 grep -qx 'classes.dex' apk_list.txt && ok "classes.dex موجود" || bad "classes.dex مفقود"
 
@@ -27,36 +28,39 @@ if [ "${SKIP_AAPT:-0}" != "1" ]; then
   grep -q "application-label.*زاد الذاكرين" badging.txt && ok "اسم التطبيق زاد الذاكرين" || bad "اسم التطبيق"
   "$BT/aapt2" dump xmltree "$APK" --file AndroidManifest.xml > manifest.txt
   grep -q "supportsRtl.*=true" manifest.txt && ok "supportsRtl=true" || bad "supportsRtl"
-  "$BT/apksigner" verify "$APK" && ok "توقيع APK صالح" || bad "توقيع APK"
+  "$BT/apksigner" verify "$APK" > signer.txt 2>&1 && ok "توقيع APK صالح" || bad "توقيع APK"
   "$BT/aapt2" dump resources "$APK" > resources.txt
   for r in amiri_regular amiri_bold noto_naskh_regular noto_naskh_medium noto_naskh_semibold noto_naskh_bold; do
     grep -q "font/$r" resources.txt && ok "مورد الخط $r" || bad "مورد الخط $r مفقود"
   done
 fi
 
-# الأصول: العدد والمطابقة بايتًا لبايت
-src_count=$(find "$SRC" -type f | wc -l)
-apk_count=$(unzip -Z1 "$APK" | grep '^assets/' | grep -vc '/$')
-[ "$src_count" = "$apk_count" ] && ok "عدد ملفات assets = $apk_count" || bad "عدد assets: المصدر $src_count مقابل APK $apk_count"
+# الأصول: كل ملف مصدر يجب أن يوجد في APK مطابقًا بايتًا لبايت. الإضافات من أدوات البناء تُسجَّل INFO فقط.
+grep '^assets/' apk_list.txt | grep -v '/$' | sed 's#^assets/##' | sort > apk_assets.txt
+( cd "$SRC" && find . -type f | sed 's#^\./##' | sort ) > src_assets.txt
+missing=$(comm -13 apk_assets.txt src_assets.txt)
+extras=$(comm -23 apk_assets.txt src_assets.txt)
+[ -z "$missing" ] && ok "كل ملفات assets المصدرية ($(wc -l < src_assets.txt)) موجودة في APK" || bad "ملفات assets ناقصة في APK: $(echo $missing)"
+[ -n "$extras" ] && log "INFO: ملفات إضافية في assets أضافتها أدوات البناء: $(echo $extras)"
 mism=0
-while IFS= read -r f; do
-  rel="${f#$SRC/}"
-  cmp -s <(unzip -p "$APK" "assets/$rel") "$f" || { log "  اختلاف/نقص: $rel"; mism=$((mism+1)); }
-done < <(find "$SRC" -type f | sort)
+while IFS= read -r rel; do
+  cmp -s <(unzip -p "$APK" "assets/$rel") "$SRC/$rel" || { log "  اختلاف: $rel"; mism=$((mism+1)); }
+done < src_assets.txt
 [ "$mism" = 0 ] && ok "كل ملفات assets مطابقة بايتًا لبايت" || bad "$mism ملف assets غير مطابق"
 
 # الخطوط داخل APK مطابقة للبصمات المثبتة
-unzip -Z1 "$APK" | grep '\.ttf$' | while IFS= read -r e; do unzip -p "$APK" "$e" | sha256sum | cut -d' ' -f1; done | sort > apk_fonts.txt
+grep '\.ttf$' apk_list.txt | while IFS= read -r e; do unzip -p "$APK" "$e" | sha256sum | cut -d' ' -f1; done | sort > apk_fonts.txt
 cut -d' ' -f1 third_party/fonts.sha256 | sort > expected_fonts.txt
 diff -q apk_fonts.txt expected_fonts.txt >/dev/null && ok "الخطوط المضمّنة في APK مطابقة للبصمات المثبتة ($(wc -l < apk_fonts.txt) خطوط)" || bad "الخطوط في APK لا تطابق البصمات"
 
-if [ "$FAILED" != 0 ]; then
+if [ "${#FAILS[@]}" != 0 ]; then
   log "---------- تشخيص الفشل ----------"
-  log "أسطر FAIL:"; grep '^FAIL' "$REPORT" | tee -a /dev/null
-  for f in badging.txt manifest.txt; do
-    [ -f "$f" ] && { log "--- $f (أول 60 سطرًا)"; head -60 "$f" | tee -a "$REPORT"; }
+  for f in badging.txt manifest.txt signer.txt; do
+    [ -f "$f" ] && { log "--- $f (أول 40 سطرًا)"; head -40 "$f" | tee -a "$REPORT"; }
   done
-  [ -f resources.txt ] && { log "--- موارد الخطوط"; grep -m12 'font/' resources.txt | tee -a "$REPORT"; }
+  log "---------- الفحوص الفاشلة ----------"
+  for f in "${FAILS[@]}"; do log "FAIL: $f"; done
+  log "RESULT: FAILED — ${#FAILS[@]} فحص فاشل: $(printf '[%s] ' "${FAILS[@]}")"
+  exit 1
 fi
-[ "$FAILED" = 0 ] && log "RESULT: SUCCESS" || log "RESULT: FAILED"
-exit "$FAILED"
+log "RESULT: SUCCESS"
